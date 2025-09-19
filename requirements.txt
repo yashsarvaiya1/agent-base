@@ -1,0 +1,7 @@
+fastapi[standard]
+python-dotenv
+langgraph
+langchain[google-genai]
+langchain-tavily
+asyncpg
+redis
